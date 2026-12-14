@@ -143,5 +143,5 @@ window.KURO_CONFIG = {
     { icon:"✅", step:"4", title:"Send it", desc:"Tap the orange button. We call or email you within 1 hour." },
     { icon:"🔧", step:"5", title:"Bring your car", desc:"Come at your time. We fix it. You get an invoice by email." }
   ]
-  
+
 };
