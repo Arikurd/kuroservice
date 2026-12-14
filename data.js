@@ -12,8 +12,8 @@ window.KURO_CONFIG = {
     phone: "+1 555 010 2030",
     phoneRaw: "+15550102030",           // used for tel: links, no spaces
     email: "hello@kuroservice.com",
-    address: "Unit 4, 128 Harrow Road",
-    city: "Midtown, MT 40210",
+    address: "mamostayan, mt 86",
+    city: "halbja, mamostayan",
     mapQuery: "128 Harrow Road Midtown",
     warranty: "12 months / 12,000 miles",
     announce: "🔧 Free diagnostic scan with any online booking this month",
